@@ -1,1 +1,3 @@
-* Nothing of note yet
+* Partial convolution based padding
+* Wasserstein loss
+* etc... (more tba)
